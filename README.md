@@ -1,6 +1,6 @@
 # P-Stat
 
-P-Stat é um gerenciador de processos desenvolvido em bash.
+P-Stat é um monitor de processos desenvolvido em bash.
 
 ## Como o P-Stat funciona?
 
