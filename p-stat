@@ -6,12 +6,13 @@ MODO="${1:---all}"
 case "$MODO" in
 --help|-h)
         cat << 'EOF'
-P-Stat - O gerenciador de processos
+P-Stat - Monitor de processos
 
 --help, -h  Ajuda
 --cpu, -c   Consumo de CPU
 --ram, -r   Consumo de RAM
 --grep, -g  Processo específico
+--version, -v  Versão do P-Stat
 EOF
 exit 0
 ;;
@@ -23,6 +24,13 @@ MODO="ram"
 ;;
 --grep|-g)
 MODO="grep"
+;;
+--version|-v)
+cat << 'EOF'
+P-Stat - Monitor de processos
+V1.1
+EOF
+exit 0
 ;;
 --all)
 MODO="all"

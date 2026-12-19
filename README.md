@@ -57,3 +57,4 @@ p-stat <flag>
 | `-c` ou `--cpu` | Lista até 9 processos, focando em consumo de CPU |
 | `-r` ou `--ram` | Lista até 9 processos, focando em consumo de RAM | 
 | `-g` ou `--grep` | Lista o processo específico que o usuário procura |
+| `-v` ou `--version` | Mostra a versão do P-Stat |
