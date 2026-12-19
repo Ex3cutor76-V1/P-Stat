@@ -24,6 +24,8 @@ a prática vale como RSS por processo (sem swap e com páginas compartilhadas co
 
 ## Significado de cada sigla
 
+![P-Stat Imagem](P-Stat.jpeg)
+
 PID - É o PID do processo em si, é um ID para identificar o processo e sim seus números são únicos, naquele momento, eles são distribuidos pelo Kernel.
 
 USR - É o usuário que executou aquele processo.
